@@ -73,6 +73,7 @@ APIs for product research, catalog intelligence, pricing, reviews, shopping resu
 - [Bazaarvoice Developer Portal](https://developer.bazaarvoice.com/) — Developer resources for Bazaarvoice product reviews, questions, and related commerce content. `API`
 - [Bloomreach Discovery APIs](https://documentation.bloomreach.com/discovery/reference/welcome) — APIs for product-catalog ingestion, search, merchandising, and recommendations. `REST`
 - [Bright Data Amazon Scraper API](https://docs.brightdata.com/datasets/scrapers/amazon/introduction) — Structured Amazon product, review, seller, and search-result data via API. `REST`
+- [CompsAPI](https://compsapi.com/docs) — Sold-listing and live-listing data from eBay and other resale marketplaces, with sold prices, accepted Best Offer prices and price statistics. `REST` `MCP`
 - [DataForSEO Merchant API](https://docs.dataforseo.com/v3/merchant/) — Product and merchant-data API documentation from DataForSEO. `REST`
 - [Keepa API](https://keepa.com/api-docs/) — Amazon product, price-history, offer, seller, deal, and product-tracking data. `REST`
 - [PowerReviews APIs](https://apidocs.powerreviews.com/) — APIs for product-review, question-and-answer, review-display, and review-submission integrations. `REST`
