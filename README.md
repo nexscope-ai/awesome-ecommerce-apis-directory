@@ -115,6 +115,7 @@ APIs for product imagery, image editing, video rendering, and virtual try-on. Th
 - [remove.bg API](https://www.remove.bg/api) — API for removing image backgrounds. `REST`
 - [Shotstack API](https://shotstack.io/docs/guide/) — APIs for programmatic video generation and editing workflows. `REST`
 - [TryOn API](https://docs.tryonvirtual.com/) — APIs for virtual try-on product setup and storefront integration. `REST`
+- [AMZ Downloader API](https://amzdownloader.com/docs) — REST API for retrieving available Amazon product images, grouped variant images, and listing videos, with asynchronous jobs and conversion of supported video playlists. `REST`
 
 ## Ecommerce Automation and Agent Tools
 
