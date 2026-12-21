@@ -109,6 +109,7 @@ APIs for product imagery, image editing, video rendering, and virtual try-on. Th
 - [Bannerbear API](https://developers.bannerbear.com/v2/) — Template-based image and video generation APIs. `REST`
 - [Cloudinary Image Upload API](https://cloudinary.com/documentation/image_upload_api_reference) — APIs for uploading, transforming, and delivering image assets. `REST`
 - [Creatomate API](https://creatomate.com/docs/api/reference/introduction) — APIs for programmatic image and video rendering from templates or JSON instructions. `REST`
+- [Ace Data Cloud Product Video API](https://docs.acedata.cloud/en/guides/kling/kling_goods_studio) — Creates a product video from product images and a title, and exposes a task endpoint for asynchronous results. `REST`
 - [FASHN API](https://docs.fashn.ai/) — Fashion-focused image-generation and virtual-try-on APIs. `REST`
 - [Photoroom API](https://docs.photoroom.com/getting-started/how-does-the-api-work) — AI image-editing APIs for background removal, relighting, resizing, and background generation. `REST`
 - [Pixelcut API](https://www.pixelcut.ai/docs/api-reference/index) — Image APIs for background removal, upscaling, background generation, and virtual try-on. `REST`
