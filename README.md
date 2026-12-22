@@ -100,6 +100,7 @@ APIs for payments, tax, shipping, tracking, fulfillment, customer-support, and p
 - [ShipEngine API](https://www.shipengine.com/docs/) — Shipping API documentation for ShipEngine, which is transitioning to ShipStation API branding. `REST`
 - [ShipStation API](https://www.shipstation.com/docs/api/) — APIs for order and shipping workflows in ShipStation. `REST`
 - [Stripe API](https://docs.stripe.com/api) — APIs for payments and commerce-related payment workflows. `REST`
+- [VAT Number API](https://vatnumberapi.com/#docs) — API for validating EU VAT numbers against VIES, with checksum checks for UK, Swiss, Norwegian and Australian numbers (OpenAPI spec at https://vatnumberapi.com/openapi.json). `REST`
 
 ## Product Creative APIs
 
